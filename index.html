@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madison Massad — Drawings, Prints & Archival Works</title>
+  <meta name="description" content="Portfolio of Madison Massad, 2D fine artist specializing in intaglio printmaking, drawings, and works on paper addressing themes of family, domestic heirloom, and memory.">
+
+  <!-- Typography: Cormorant Garamond, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="is-index theme-light">
+
+  <!-- Dual-Layer Atmospheric Gradient Backdrop (Slow Cross-Fading Canvas) -->
+  <div class="gradient-backdrop-stage" aria-hidden="true">
+    <div class="gradient-layer gradient-layer-a"></div>
+    <div class="gradient-layer gradient-layer-b"></div>
+  </div>
+
+  <!-- Mobile Top Bar Header -->
+  <header class="mobile-header">
+    <a href="index.html" class="mobile-title">Madison Massad</a>
+    <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <nav class="site-nav">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link is-active">Index</a></li>
+        <li><a href="gallery.html" class="nav-link">Works</a></li>
+        <!-- Temporarily hidden
+        <li><a href="bio.html" class="nav-link">Statement & Bio</a></li>
+        <li><a href="cv.html" class="nav-link">Curriculum Vitae</a></li>
+        -->
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div style="margin-top: auto; padding-top: 24px; border-top: 1px solid var(--border-current);">
+      <a href="bfa.html" class="bfa-archive-link">BFA Review Archive →</a>
+    </div>
+  </div>
+
+  <div class="app-container">
+    <!-- Desktop Left-Hand Sidebar (Latent: fades in after Book Cover scroll) -->
+    <aside class="site-sidebar sidebar-latent" aria-label="Main Site Navigation">
+      <div class="sidebar-header">
+        <h1 class="site-title"><a href="index.html">Madison Massad</a></h1>
+        <p class="site-subtitle">Fine Artwork</p>
+      </div>
+
+      <nav class="site-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link is-active">Index</a></li>
+          <li><a href="gallery.html" class="nav-link">Works</a></li>
+          <!-- Temporarily hidden
+          <li><a href="bio.html" class="nav-link">Statement & Bio</a></li>
+          <li><a href="cv.html" class="nav-link">Curriculum Vitae</a></li>
+          -->
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <footer class="sidebar-footer">
+        <a href="bfa.html" class="bfa-archive-link">BFA Review Archive</a>
+        <p class="colophon-note">© 2026 Madison Massad. Archival Practice.</p>
+      </footer>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="site-main">
+
+      <!-- 1. FULL-SCREEN "BOOK COVER" ENTRY (100dvh) -->
+      <section class="book-cover" aria-label="Book Cover Entrance">
+        <div></div> <!-- Spacer for balanced centering -->
+
+        <div class="book-cover-inner">
+          <p class="book-cover-kicker memory-surface">Fine Art Archive</p>
+          <h2 class="book-cover-title memory-surface">Madison Massad</h2>
+
+          <figure class="book-cover-figure memory-surface">
+            <!-- Cover Artwork -->
+            <img src="images/cover.jpg" alt="Pastel artwork of draped figures along a shoreline reflected in wet sand under a blue sky">
+          </figure>
+        </div>
+
+        <button id="enterArchiveCue" class="book-cover-cue" aria-label="Enter curated archive scroll">
+          <span>Scroll or Click to Enter Archive</span>
+          <span class="book-cover-cue-arrow" aria-hidden="true"></span>
+        </button>
+      </section>
+
+      <!-- 2. THE CURATED EXHIBITION SCROLL -->
+      <section class="curated-scroll-section" id="curatedScrollSection" aria-label="Curated Exhibition Works">
+        <div class="curated-works-wrapper">
+
+          <!-- Work 01 (Dark Slate Background) -->
+          <article class="curated-work-item work-theme-dark" data-work-id="work-01">
+            <div class="curated-work-image-col">
+              <figure class="curated-work-figure memory-surface" role="button" tabindex="0" aria-label="Enlarge Luis (My Dad)">
+                <img src="images/work-01.jpg" alt="Pastel portrait of a man in a dark baseball cap and red shirt drawn directly on a large map of Arizona" loading="lazy">
+              </figure>
+            </div>
+            <div class="curated-work-meta-col memory-surface">
+              <div class="curated-catalog-tag">
+                <span class="mono-tag">ARC-2025-01</span>
+                <span class="mono-tag">· Pastel Drawing on Map</span>
+              </div>
+              <h3 class="curated-work-title">Luis (My Dad)</h3>
+              <div class="curated-work-specs">
+                <span>Pastel drawing on map</span>
+                <span>42 1/8" × 44"</span>
+                <span>2025</span>
+              </div>
+              <div class="curated-marginalia-box">
+                <p class="marginalia-text">“When looking at the different map options I knew I had to pick the Arizona one. Not only did I live there years ago but I also had the perfect photo in mind. One of my dad watching us play at a park we used to frequent.”</p>
+              </div>
+              <button class="view-detail-btn">Inspect Artwork →</button>
+            </div>
+          </article>
+
+          <!-- Work 02 (Dark Umber Background) -->
+          <article class="curated-work-item stagger-reverse work-theme-dark" data-work-id="work-02">
+            <div class="curated-work-image-col">
+              <figure class="curated-work-figure memory-surface" role="button" tabindex="0" aria-label="Enlarge Sunset">
+                <img src="images/work-02.jpg" alt="Analog chemigram print featuring warm rust-orange and blue chemical reactions along a diagonal horizon over deep brown and black tones" loading="lazy">
+              </figure>
+            </div>
+            <div class="curated-work-meta-col memory-surface">
+              <div class="curated-catalog-tag">
+                <span class="mono-tag">ARC-2026-02</span>
+                <span class="mono-tag">· Chemigram</span>
+              </div>
+              <h3 class="curated-work-title">Sunset</h3>
+              <div class="curated-work-specs">
+                <span>Chemigram</span>
+                <span>4" × 6"</span>
+                <span>2026</span>
+              </div>
+              <div class="curated-marginalia-box">
+                <p class="marginalia-text">“Experimentation when learning about chemigrams was key to achieving the various colors from the chemical reactions.”</p>
+              </div>
+              <button class="view-detail-btn">Inspect Artwork →</button>
+            </div>
+          </article>
+
+          <!-- Work 03 (Light Soft Parchment Background) -->
+          <article class="curated-work-item work-theme-light" data-work-id="work-03">
+            <div class="curated-work-image-col">
+              <figure class="curated-work-figure memory-surface" role="button" tabindex="0" aria-label="Enlarge Sun">
+                <img src="images/work-03.jpg" alt="Scratchback screenprint of a golden sun with a face over a light blue spray-painted sky with white clouds" loading="lazy">
+              </figure>
+            </div>
+            <div class="curated-work-meta-col memory-surface">
+              <div class="curated-catalog-tag">
+                <span class="mono-tag">ARC-2025-03</span>
+                <span class="mono-tag">· Screenprint</span>
+              </div>
+              <h3 class="curated-work-title">Sun</h3>
+              <div class="curated-work-specs">
+                <span>Scratchback screenprint on spray painted paper</span>
+                <span>9 1/2" × 12 1/2"</span>
+                <span>2025</span>
+              </div>
+              <div class="curated-marginalia-box">
+                <p class="marginalia-text">“The sun depicted in the print was originally an image of a necklace that my mom owns. It’s something that my grandpa gave to her and will eventually be passed down to me.”</p>
+              </div>
+              <button class="view-detail-btn">Inspect Artwork →</button>
+            </div>
+          </article>
+
+          <!-- Work 04 (Dark Carbon Iron Background) -->
+          <article class="curated-work-item stagger-reverse work-theme-dark" data-work-id="work-04">
+            <div class="curated-work-image-col">
+              <figure class="curated-work-figure memory-surface" role="button" tabindex="0" aria-label="Enlarge Beach">
+                <img src="images/work-04.jpg" alt="Pastel drawing of draped figures along a shoreline reflected in wet sand under a blue sky" loading="lazy">
+              </figure>
+            </div>
+            <div class="curated-work-meta-col memory-surface">
+              <div class="curated-catalog-tag">
+                <span class="mono-tag">ARC-2026-04</span>
+                <span class="mono-tag">· Pastel Drawing on Paper</span>
+              </div>
+              <h3 class="curated-work-title">Beach</h3>
+              <div class="curated-work-specs">
+                <span>Pastel drawing on paper</span>
+                <span>12 1/2" × 9 1/2"</span>
+                <span>2026</span>
+              </div>
+              <div class="curated-marginalia-box">
+                <p class="marginalia-text">“The photoshoot to get the reference image for this piece was both extremely fun and stress full. Fun because going to the beach with friends is always relaxing, but stressful because I desperately didn’t want anyone to drown.”</p>
+              </div>
+              <button class="view-detail-btn">Inspect Artwork →</button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- MULTI-IMAGE LIGHTBOX MODAL -->
+  <div id="artworkLightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Artwork Detail View">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-container">
+      <button id="lightboxCloseBtn" class="lightbox-close-btn" aria-label="Close Lightbox">×</button>
+      <button id="lightboxPrevBtn" class="lightbox-nav-btn lightbox-prev-btn" aria-label="Previous Artwork">←</button>
+      <button id="lightboxNextBtn" class="lightbox-nav-btn lightbox-next-btn" aria-label="Next Artwork">→</button>
+
+      <!-- Left Stage: Large Artwork Image & View Switcher -->
+      <div class="lightbox-stage">
+        <div class="lightbox-img-wrapper">
+          <img id="lightboxActiveImg" src="" alt="Artwork detail display">
+        </div>
+        <div id="lightboxViewsSwitcher" class="lightbox-views-switcher"></div>
+      </div>
+
+      <!-- Right Panel: Metadata & Intimate Storytelling Marginalia -->
+      <div class="lightbox-panel">
+        <div class="lightbox-meta-top">
+          <span id="lightboxCatalogNo" class="lightbox-catalog-badge">ARC-0000</span>
+          <h2 id="lightboxTitle" class="lightbox-title serif-heading">Artwork Title</h2>
+          <div class="lightbox-specs-ledger">
+            <div class="lightbox-spec-item">
+              <span class="lightbox-spec-label">Year of Execution</span>
+              <span id="lightboxYear">2026</span>
+            </div>
+            <div class="lightbox-spec-item">
+              <span class="lightbox-spec-label">Medium & Paper</span>
+              <span id="lightboxMedium">Intaglio on Rives BFK</span>
+            </div>
+            <div class="lightbox-spec-item">
+              <span class="lightbox-spec-label">Dimensions</span>
+              <span id="lightboxDims">18" × 24"</span>
+            </div>
+          </div>
+          <div class="lightbox-marginalia-quote">
+            <p id="lightboxMarginalia" class="marginalia-text"></p>
+          </div>
+        </div>
+        <div class="lightbox-meta-bottom">
+          <p class="mono-tag" style="opacity: 0.6;">Use Left/Right arrows to cycle works · 1/2 for detail views</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data/artworks.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

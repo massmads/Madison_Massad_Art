@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Studio Inquiries — Clara Mercer Archive</title>
+  <meta name="description" content="Contact Clara Mercer for exhibition inquiries, print exchanges, editions, and curatorial collaborations.">
+
+  <!-- Typography: Cormorant Garamond, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-light">
+
+  <!-- Mobile Top Bar Header -->
+  <header class="mobile-header">
+    <a href="index.html" class="mobile-title">Madison Massad</a>
+    <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <nav class="site-nav">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Index</a></li>
+        <li><a href="gallery.html" class="nav-link">Works</a></li>
+        <!-- Temporarily hidden
+        <li><a href="bio.html" class="nav-link">Statement & Bio</a></li>
+        <li><a href="cv.html" class="nav-link">Curriculum Vitae</a></li>
+        -->
+        <li><a href="contact.html" class="nav-link is-active">Contact</a></li>
+      </ul>
+    </nav>
+    <div style="margin-top: auto; padding-top: 24px; border-top: 1px solid var(--border-current);">
+      <a href="bfa.html" class="bfa-archive-link">BFA Review Archive →</a>
+    </div>
+  </div>
+
+  <div class="app-container">
+    <!-- Desktop Left-Hand Sidebar -->
+    <aside class="site-sidebar" aria-label="Main Site Navigation">
+      <div class="sidebar-header">
+        <h1 class="site-title"><a href="index.html">Madison Massad</a></h1>
+        <p class="site-subtitle">Fine Artwork</p>
+      </div>
+
+      <nav class="site-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Index</a></li>
+          <li><a href="gallery.html" class="nav-link">Works</a></li>
+          <!-- Temporarily hidden
+          <li><a href="bio.html" class="nav-link">Statement & Bio</a></li>
+          <li><a href="cv.html" class="nav-link">Curriculum Vitae</a></li>
+          -->
+          <li><a href="contact.html" class="nav-link is-active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <footer class="sidebar-footer">
+        <a href="bfa.html" class="bfa-archive-link">BFA Review Archive</a>
+        <p class="colophon-note">© 2026 Madison Massad. Archival Practice.</p>
+      </footer>
+    </aside>
+
+    <!-- Main Content: Direct Editorial Contact Ledger -->
+    <main class="site-main">
+      <div class="contact-ledger-container">
+        
+        <header class="contact-header memory-surface">
+          <h2 class="page-title">Contact</h2>
+        </header>
+
+        <!-- Main Email Ledger Block -->
+        <div class="contact-block memory-surface">
+          <p class="mono-tag" style="margin-bottom: 16px;">STUDIO ARCHIVE DISPATCH</p>
+          <span id="contactEmailText" class="contact-email-display">madisonmassadart@gmail.com</span>
+          
+          <div class="contact-action-group">
+            <button id="copyEmailBtn" class="contact-btn contact-btn-primary" aria-label="Copy studio email address to clipboard">
+              Copy Email to Clipboard
+            </button>
+            <a href="mailto:madisonmassadart@gmail.com" class="contact-btn contact-btn-secondary" aria-label="Open default mail client">
+              Open Mail Client (mailto:)
+            </a>
+            <span id="clipboardFeedback" class="clipboard-feedback" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <!-- Social & Permanent Archive Channels -->
+        <div class="memory-surface" style="margin-top: 48px;">
+          <p class="mono-tag" style="margin-bottom: 16px;">DIGITAL ARCHIVE PLATFORMS</p>
+          <ul class="social-links-list">
+            <li><a href="https://www.instagram.com/mad_massad_art/" target="_blank" rel="noopener noreferrer" class="social-link">Instagram (@mad_massad_art) ↗</a></li>
+            <li><a href="bfa.html" class="social-link">BFA Review Dossier ↗</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

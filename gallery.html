@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Works — Clara Mercer Archive</title>
+  <meta name="description" content="Complete archive and gallery of prints, intaglio etchings, drypoints, and drawings by Clara Mercer.">
+
+  <!-- Typography: Cormorant Garamond, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-light">
+
+  <!-- Mobile Top Bar Header -->
+  <header class="mobile-header">
+    <a href="index.html" class="mobile-title">Madison Massad</a>
+    <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <nav class="site-nav">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Index</a></li>
+        <li><a href="gallery.html" class="nav-link is-active">Works</a></li>
+        <!-- Temporarily hidden
+        <li><a href="bio.html" class="nav-link">Statement & Bio</a></li>
+        <li><a href="cv.html" class="nav-link">Curriculum Vitae</a></li>
+        -->
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div style="margin-top: auto; padding-top: 24px; border-top: 1px solid var(--border-current);">
+      <a href="bfa.html" class="bfa-archive-link">BFA Review Archive →</a>
+    </div>
+  </div>
+
+  <div class="app-container">
+    <!-- Desktop Left-Hand Sidebar -->
+    <aside class="site-sidebar" aria-label="Main Site Navigation">
+      <div class="sidebar-header">
+        <h1 class="site-title"><a href="index.html">Madison Massad</a></h1>
+        <p class="site-subtitle">Fine Artwork</p>
+      </div>
+
+      <nav class="site-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Index</a></li>
+          <li><a href="gallery.html" class="nav-link is-active">Works</a></li>
+          <!-- Temporarily hidden
+          <li><a href="bio.html" class="nav-link">Statement & Bio</a></li>
+          <li><a href="cv.html" class="nav-link">Curriculum Vitae</a></li>
+          -->
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <footer class="sidebar-footer">
+        <a href="bfa.html" class="bfa-archive-link">BFA Review Archive</a>
+        <p class="colophon-note">© 2026 Madison Massad. Archival Practice.</p>
+      </footer>
+    </aside>
+
+    <!-- Main Content Area: Gallery System -->
+    <main class="site-main">
+      <div class="gallery-page-container">
+        
+        <!-- Gallery Header -->
+        <header class="gallery-header memory-surface">
+          <h2 class="page-title">Works</h2>
+        </header>
+
+        <!-- Filter Controls Bar -->
+        <nav class="filter-bar memory-surface" aria-label="Artwork Filters">
+          <div class="filter-group">
+            <span class="filter-group-label">Year:</span>
+            <div id="yearFilterPills" class="filter-pills">
+              <!-- Populated dynamically from js/data/artworks.js -->
+            </div>
+          </div>
+        </nav>
+
+        <!-- Asymmetrical Masonry Grid Container -->
+        <section id="masonryGallery" aria-label="Artwork Gallery Grid">
+          <!-- Populated by renderMasonryGrid() in js/main.js -->
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- MULTI-IMAGE LIGHTBOX MODAL -->
+  <div id="artworkLightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Artwork Detail View">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-container">
+      <button id="lightboxCloseBtn" class="lightbox-close-btn" aria-label="Close Lightbox">×</button>
+      <button id="lightboxPrevBtn" class="lightbox-nav-btn lightbox-prev-btn" aria-label="Previous Artwork">←</button>
+      <button id="lightboxNextBtn" class="lightbox-nav-btn lightbox-next-btn" aria-label="Next Artwork">→</button>
+
+      <!-- Left Stage: Large Artwork Image & View Switcher -->
+      <div class="lightbox-stage">
+        <div class="lightbox-img-wrapper">
+          <img id="lightboxActiveImg" src="" alt="Artwork detail display">
+        </div>
+        <div id="lightboxViewsSwitcher" class="lightbox-views-switcher"></div>
+      </div>
+
+      <!-- Right Panel: Metadata & Storytelling Marginalia -->
+      <div class="lightbox-panel">
+        <div class="lightbox-meta-top">
+          <span id="lightboxCatalogNo" class="lightbox-catalog-badge">ARC-0000</span>
+          <h2 id="lightboxTitle" class="lightbox-title serif-heading">Artwork Title</h2>
+          <div class="lightbox-specs-ledger">
+            <div class="lightbox-spec-item">
+              <span class="lightbox-spec-label">Year of Execution</span>
+              <span id="lightboxYear">2026</span>
+            </div>
+            <div class="lightbox-spec-item">
+              <span class="lightbox-spec-label">Medium & Paper</span>
+              <span id="lightboxMedium">Intaglio on Rives BFK</span>
+            </div>
+            <div class="lightbox-spec-item">
+              <span class="lightbox-spec-label">Dimensions</span>
+              <span id="lightboxDims">18" × 24"</span>
+            </div>
+          </div>
+          <div class="lightbox-marginalia-quote">
+            <p id="lightboxMarginalia" class="marginalia-text"></p>
+          </div>
+        </div>
+        <div class="lightbox-meta-bottom">
+          <p class="mono-tag" style="opacity: 0.6;">Use Left/Right arrows to cycle works · 1/2 for detail views</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data/artworks.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

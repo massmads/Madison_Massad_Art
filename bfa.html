@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BFA Portfolio Review Submission — Madison Massad</title>
+  <meta name="description" content="Academic portfolio review submission for Bachelor of Fine Arts degree. 2000, 3000, and 4000-level coursework ledger.">
+
+  <!-- Typography: Cormorant Garamond, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bfa-isolated-body">
+
+  <div class="bfa-container">
+    
+    <!-- Standard Academic Top Header -->
+    <header class="bfa-header">
+      <div class="bfa-header-titles">
+        <h1 class="bfa-student-name">Madison Massad</h1>
+        <p class="bfa-submission-subtitle">BFA Portfolio Review Submission</p>
+      </div>
+
+      <!-- Navigation: Return to Home & Rubric Section Jumps -->
+      <nav class="bfa-section-jump-nav" aria-label="Coursework Sections Navigation">
+        <a href="index.html" class="bfa-home-btn">← Back to Home</a>
+        <a href="#sectionFoundation" class="bfa-jump-link">↓ Section 1: Foundation (2000-Level)</a>
+        <a href="#sectionAdvanced" class="bfa-jump-link">↓ Section 2: Advanced (3000/4000-Level)</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- SECTION 1: FOUNDATION & 2000-LEVEL COURSEWORK (Strictly Up to 6 Works) -->
+      <section id="sectionFoundation" class="bfa-rubric-section" aria-labelledby="foundationSectionTitle">
+        <div class="bfa-section-banner">
+          <h2 id="foundationSectionTitle" class="bfa-section-heading">Section 1: Foundation & 2000-Level Coursework</h2>
+          <span class="bfa-count-badge">6 of 6 Required Works Documented</span>
+        </div>
+
+        <div id="bfaFoundationWorks" class="bfa-works-grid">
+          <!-- Populated from js/data/bfa-works.js -->
+        </div>
+      </section>
+
+      <!-- SECTION 2: 3000 & 4000-LEVEL COURSEWORK (Strictly 10 to 15 Works — 10 Populated) -->
+      <section id="sectionAdvanced" class="bfa-rubric-section" aria-labelledby="advancedSectionTitle">
+        <div class="bfa-section-banner">
+          <h2 id="advancedSectionTitle" class="bfa-section-heading">Section 2: 3000 & 4000-Level Coursework</h2>
+          <span class="bfa-count-badge">10 Works Documented (Advanced Studio)</span>
+        </div>
+
+        <div id="bfaAdvancedWorks" class="bfa-works-grid">
+          <!-- Populated from js/data/bfa-works.js -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Subtle Archival Footer -->
+    <footer style="margin-top: 60px; padding-top: 24px; border-top: 1px solid #DDDDDD; display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 0.75rem; color: #777777; flex-wrap: wrap; gap: 16px;">
+      <span>BFA Portfolio Review Dossier · Candidate: Madison Massad</span>
+      <a href="index.html" class="bfa-home-btn">← Back to Home</a>
+    </footer>
+
+  </div>
+
+  <!-- 1920px FULL DIGITAL CAPTURE INSPECTION MODAL -->
+  <div id="bfaCaptureModal" class="bfa-capture-modal" role="dialog" aria-modal="true" aria-label="1920px Digital Capture Inspection Modal">
+    <div class="bfa-modal-actions">
+      <a id="bfaModalFullImgBtn" class="bfa-modal-full-btn" href="#" target="_blank" rel="noopener noreferrer" aria-label="View full image alone in new tab">View Full Image ↗</a>
+      <button id="bfaModalCloseBtn" class="bfa-modal-close-btn" aria-label="Close 1920px inspection modal">×</button>
+    </div>
+    <div class="bfa-capture-img-wrap">
+      <img id="bfaModalImg" src="" alt="High-resolution digital capture view">
+    </div>
+    <div id="bfaModalCaption" class="bfa-capture-footer"></div>
+  </div>
+
+  <!-- Isolated Scripts -->
+  <script src="js/data/bfa-works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
